@@ -1,6 +1,6 @@
 {
-  "version": "2025.1",
-  "updatedAt": "2025-12-09T16:00:00Z",
+  "version": "2027.1",
+  "updatedAt": "2026-12-30T02:05:00Z",
   "years": [
     {
       "year": 2025,
@@ -161,10 +161,107 @@
         {
           "date": "2026-09-02",
           "description": "Lễ Quốc Khánh (National Day)"
-        },     
+        },
         {
           "date": "2026-11-24",
           "description": "Ngày Văn hoá Việt Nam"
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "holidays": [
+        {
+          "date": "2027-01-01",
+          "description": "Tết Dương Lịch (New Year's Day)"
+        },
+        {
+          "date": "2027-01-02",
+          "description": "Tết Dương Lịch - Extended (New Year's Day)"
+        },
+        {
+          "date": "2027-01-03",
+          "description": "Tết Dương Lịch - Extended (New Year's Day)"
+        },
+        {
+          "date": "2027-02-04",
+          "description": "Tết Nguyên Đán - Day 1 (Vietnamese New Year)"
+        },
+        {
+          "date": "2027-02-05",
+          "description": "Tết Nguyên Đán - Day 2 (Vietnamese New Year)"
+        },
+        {
+          "date": "2027-02-06",
+          "description": "Tết Nguyên Đán - Day 3 (Vietnamese New Year)"
+        },
+        {
+          "date": "2027-02-07",
+          "description": "Tết Nguyên Đán - Day 4 (Vietnamese New Year)"
+        },
+        {
+          "date": "2027-02-08",
+          "description": "Tết Nguyên Đán - Day 5 (Vietnamese New Year)"
+        },
+        {
+          "date": "2027-02-09",
+          "description": "Tết Nguyên Đán - Day 6 (Vietnamese New Year)"
+        },
+        {
+          "date": "2027-02-10",
+          "description": "Tết Nguyên Đán - Day 7 (Vietnamese New Year)"
+        },
+        {
+          "date": "2027-04-16",
+          "description": "Giỗ Tổ Hùng Vương (Hung Kings' Commemoration Day)"
+        },
+        {
+          "date": "2027-04-17",
+          "description": "Giỗ Tổ Hùng Vương - Extended (Hung Kings' Commemoration Day)"
+        },
+        {
+          "date": "2027-04-18",
+          "description": "Giỗ Tổ Hùng Vương - Extended (Hung Kings' Commemoration Day)"
+        },
+        {
+          "date": "2027-04-30",
+          "description": "Ngày Giải Phóng (Liberation Day)"
+        },
+        {
+          "date": "2027-05-01",
+          "description": "Ngày Quốc Tế Lao Động (International Labor Day)"
+        },
+        {
+          "date": "2027-05-02",
+          "description": "Ngày Quốc Tế Lao Động - Extended (International Labor Day)"
+        },
+        {
+          "date": "2027-05-03",
+          "description": "Ngày Quốc Tế Lao Động - Compensatory (International Labor Day)"
+        },
+        {
+          "date": "2027-07-27",
+          "description": "Ngày Thương binh - Liệt sĩ (War Invalids and Martyrs' Day)"
+        },
+        {
+          "date": "2027-09-02",
+          "description": "Lễ Quốc Khánh (National Day)"
+        },
+        {
+          "date": "2027-09-03",
+          "description": "Lễ Quốc Khánh (National Day)"
+        },
+        {
+          "date": "2027-09-04",
+          "description": "Lễ Quốc Khánh - Extended (National Day)"
+        },
+        {
+          "date": "2027-09-05",
+          "description": "Lễ Quốc Khánh - Extended (National Day)"
+        },
+        {
+          "date": "2027-11-24",
+          "description": "Ngày Văn hoá Việt Nam (Vietnamese Culture Day)"
         }
       ]
     }
